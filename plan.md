@@ -45,6 +45,13 @@ node보다 위에 위치 시킨 후, 입력창에 overflow:hidden을 먹여주�
 
 ---
 
+<코드리뷰 반영>
+
+- [x]  fetch _ async await으로 변경
+- [x]  리팩토링_ 중복제거, 템플릿리터럴 방식 돔생성
+
+---
+
 **<공부>**
 
 - [x]  prototype & —proto—공부
