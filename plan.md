@@ -69,6 +69,7 @@
 - [x]  +setInterval 을 setTimeout 재귀적인 호출방법으로 사용해보기
 - [ ]  entry point 라우터 사용
 - [ ]  API URL/RESTful URL체계
+- [ ]  throttle 알아보기
 
 ---
 
