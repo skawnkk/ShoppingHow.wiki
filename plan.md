@@ -26,7 +26,7 @@
     - [x]  검색어 롤링 (transform)
     :지난번 캘린더와 똑같은데 다른 방법으로 시도  
     setInterval/Timeout을 쓰는 방법으로 해봤다.  
-    - [ ]  setTimeout 을 사용한 부분에 new Promise 써보기 (크롱리뷰): 잘 모르겠다.
+    - [x]  setTimeout 을 사용한 부분에 new Promise 써보기 
     - [x]  +setInterval 을 setTimeout 재귀적인 호출방법으로 사용해보기
     - [x]  검색창 부분에만 보이게 하려면?
     :input내부에는 node를 넣어줄 수 없었다.  
